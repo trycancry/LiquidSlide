@@ -1,0 +1,9 @@
+GlassPort.hlsl adapts selected portions of the liquidDX11 glass shader:
+https://github.com/poncippg-spec/liquidDX11
+Source file: examples/example_win32_directx11/src/glass/shaders.h
+
+The upstream README describes the original application code as MIT licensed.
+The upstream root license (provided in liquidDX11-LICENSE.txt) names Omar
+Cornut and is identified by the upstream third-party notices as the Dear ImGui
+license; the shader itself does not identify an individual copyright holder.
+Do not attribute the shader authorship to the ImGui copyright holder.
